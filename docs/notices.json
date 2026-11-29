@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T04:32:46.378799+09:00",
- "count": 107,
+ "generated_at": "2026-11-29T10:04:49.040951+09:00",
+ "count": 105,
  "notices": [
   {
    "source": "LH",
@@ -2554,32 +2554,6 @@
   },
   {
    "source": "SH",
-   "external_id": "313481",
-   "title": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 마을과집 협동조합)",
-   "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=313481&multi_itm_seq=2",
-   "house_type": null,
-   "region_sido": "서울",
-   "region_sigungu": null,
-   "posted_at": "2026-11-23",
-   "apply_start": null,
-   "apply_end": null,
-   "status": null,
-   "institution": "서울주택도시개발공사",
-   "building_type": null,
-   "supply_count": null,
-   "winner_at": null,
-   "deposit": null,
-   "monthly_rent": null,
-   "contact": null,
-   "pdf_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=313481&fileTp=A&fileSeq=1",
-   "lat": null,
-   "lng": null,
-   "summary": null,
-   "eligibility": null,
-   "uid": "SH:313481"
-  },
-  {
-   "source": "SH",
    "external_id": "313647",
    "title": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
    "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=313647&multi_itm_seq=2",
@@ -2837,7 +2811,7 @@
    "region_sido": "경기",
    "region_sigungu": "안양시",
    "posted_at": "2026-11-25",
-   "apply_start": null,
+   "apply_start": "2026-12-07",
    "apply_end": "2026-12-09",
    "status": "공고중",
    "institution": null,
@@ -2850,8 +2824,14 @@
    "pdf_url": "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=844&atchFileSn=1789272&atchFileDtlSn=4&mode=1&v=20261125133459",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "경기도 안양시 만안구 삼덕로 31에 위치한 안양냉천 경기행복주택 입주자 모집 공고입니다. 대학생, 청년, 신혼부부·한부모가족 계층을 대상으로 모집합니다. 청약 신청은 2026년 12월 7일부터 2026년 12월 9일까지 진행됩니다.",
+   "eligibility": {
+    "age": "청년 계층: 19세 이상 39세 이하인 자 (출생일 1986.11.26 ∼ 2007.11.25)",
+    "income": "전년도 도시근로자 가구원수별 가구당 월평균소득의 100% 이하 (1인 가구 120%, 2인 가구 110%, 맞벌이 신혼부부 120% 이하)",
+    "assets": "대학생: 총 자산가액 10,800만원 이하 및 자동차 미소유 / 청년: 총 자산가액 25,100만원 이하 및 자동차가액 4,542만원 이하 / 신혼부부·한부모가족: 총 자산가액 34,500만원 이하 및 자동차가액 4,542만원 이하 ('23.3.28 이후 출생 자녀 수에 따라 자산기준 상향)",
+    "residence": "무주택자 또는 무주택세대구성원",
+    "other": "대학생·청년 계층은 혼인 중이 아닐 것, 청년·신혼부부 계층은 입주 전까지 주택청약종합저축 가입사실 증명 필요"
+   },
    "uid": "GH:임대주택-844"
   },
   {
@@ -2895,7 +2875,7 @@
    "region_sido": "경기",
    "region_sigungu": "경기도",
    "posted_at": "2026-11-27",
-   "apply_start": null,
+   "apply_start": "2026-12-09",
    "apply_end": "2026-12-11",
    "status": "공고중",
    "institution": null,
@@ -2908,8 +2888,14 @@
    "pdf_url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=855&atchFileSn=1798539&atchFileDtlSn=2&mode=1&v=20261125144101",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "경기주택도시공사에서 경기도 내 여러 시·군을 대상으로 2026년 2차 청년 매입임대 예비입주자를 모집합니다. 청약신청은 1순위의 경우 2026년 12월 9일에, 2·3순위의 경우 2026년 12월 10일부터 12월 11일까지 진행됩니다.",
+   "eligibility": {
+    "age": "① 대학생 (입ㆍ복학 예정자 포함) ② 취업준비생 (대학교 또는 고등학교 등을 졸업ㆍ중퇴 한지 2년 이내인 사람으로서 미취업자) ③ 19세 이상 39세 이하인 사람",
+    "income": "1순위: 생계·의료·주거급여 수급자 가구, 지원대상 한부모 가족, 차상위계층 가구 / 2순위: 본인과 부모의 월평균 소득이 전년도 도시근로자 가구당 월평균소득 100% 이하 / 3순위: 본인의 월평균 소득이 전년도 도시근로자 가구당 월평균소득 100% 이하",
+    "assets": "2순위: 총자산 34,500만원 이하, 자동차 4,542만원 이하(본인과 부모) / 3순위: 총자산 25,100만원 이하, 자동차 4,542만원 이하(본인)",
+    "residence": "입주자 모집 공고일 (2026.11.27.) 현재 무주택자이며 미혼인 청년",
+    "other": "기혼자, 외국인, 재외국민 신청 불가 / 경기주택도시공사 매입임대주택 현재 거주 중인 자 신청 불가"
+   },
    "uid": "GH:매입임대-855"
   },
   {
@@ -2969,32 +2955,6 @@
    "summary": null,
    "eligibility": null,
    "uid": "GH:매입임대-823"
-  },
-  {
-   "source": "GH",
-   "external_id": "매입임대-812",
-   "title": "[추가모집] 26년 GH 특화형 매입임대주택 입주자 추가 모집 공고(운영기관 : 한지붕협동조합)",
-   "detail_url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=812",
-   "house_type": "매입임대",
-   "region_sido": "경기",
-   "region_sigungu": "경기도",
-   "posted_at": "2026-08-21",
-   "apply_start": null,
-   "apply_end": null,
-   "status": "-",
-   "institution": null,
-   "building_type": null,
-   "supply_count": null,
-   "winner_at": null,
-   "deposit": null,
-   "monthly_rent": null,
-   "contact": null,
-   "pdf_url": null,
-   "lat": null,
-   "lng": null,
-   "summary": null,
-   "eligibility": null,
-   "uid": "GH:매입임대-812"
   },
   {
    "source": "GH",
