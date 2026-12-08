@@ -21,11 +21,17 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)",
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a25463220952&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "충청북도 음성군 든든전세주택(분양전환형) 총 57호의 입주자를 모집합니다. 모집공고일 기준 충청북도에 거주하는 무주택세대구성원을 대상으로 시세 90% 이하 수준의 전세로 공급합니다. 신청 접수는 2026년 12월 7일부터 12월 9일까지 진행됩니다.",
+   "eligibility": {
+    "age": "「민법」상 미성년자(19세 미만)는 공급 신청할 수 없습니다. 단, 자녀가 있는 미성년 세대주 등 일부 예외에 한하여 신청 가능",
+    "income": null,
+    "assets": null,
+    "residence": "공고일(2026.11.26.) 현재 무주택세대구성원으로 주민등록표등본상 거주하고 있는 모집권역(충청북도)에 한하여 신청 가능",
+    "other": "1세대 1주택 신청하여야 하며, 중복신청하는 경우 전부 무효처리 됩니다."
+   },
    "uid": "LH:21651"
   },
   {
@@ -47,11 +53,17 @@
    "deposit": 4076000,
    "monthly_rent": 72820,
    "contact": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)",
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a253daf60554&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "전북특별자치도 익산시에 위치한 익산한스빌 국민임대주택 예비입주자 자격완화 모집 공고입니다. 소득 및 총자산 요건 배제, 무주택 요건이 완화되어 선착순으로 모집합니다. 현장 신청 접수는 2026년 12월 22일부터 12월 23일까지 진행됩니다.",
+   "eligibility": {
+    "age": "「민법」상 미성년자(19세 미만)는 공급 신청할 수 없습니다.",
+    "income": "소득요건 배제",
+    "assets": "총자산요건 배제 (단, 세대구성원 전원이 보유하고 있는 개별 자동차가액 ( 4,542 )만원 이하)",
+    "residence": "소형·저가주택은 무주택으로 간주하고, 해당지역(익산시) 또는 연접지역에 주택이 없을 경우 허용",
+    "other": "동일유형 예비입주자 중복선정 불가, 과거 공공임대주택 불법양도·전대 행위로 적발된 후 4년이 경과되지 않은 자는 신청 불가하며 1세대 1주택 신청을 원칙으로 함"
+   },
    "uid": "LH:21650"
   },
   {
@@ -73,7 +85,7 @@
    "deposit": 11260000,
    "monthly_rent": 212190,
    "contact": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)",
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a2533c66e857&fileSn=1",
    "lat": null,
    "lng": null,
    "summary": null,
@@ -99,7 +111,7 @@
    "deposit": 26856000,
    "monthly_rent": 111900,
    "contact": "LH 콜센터 : 1600-1004 (평일 : 09:00 ~ 18:00)",
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a24e4f053b19&fileSn=1",
    "lat": null,
    "lng": null,
    "summary": null,
@@ -256,8 +268,14 @@
    "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a23ed108ea24&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "LH 서울지역본부에서 총 193호의 청년 매입임대주택 예비입주자를 모집합니다. 모집 대상은 공고일(2026.12.03) 현재 무주택자인 미혼 청년, 대학생 및 취업준비생입니다. 청약 신청은 2026년 12월 14일부터 12월 16일까지 LH청약플러스를 통해 온라인으로 진행됩니다.",
+   "eligibility": {
+    "age": "19세 이상 39세 이하인 사람 (1986.12.04. ~ 2007.12.03. 출생자)",
+    "income": "1순위: 수급자 등 자격 확인 / 2순위: 본인과 부모의 월평균소득이 전년도 도시근로자 가구원수별 가구당 월평균소득의 100% 이하 / 3순위: 본인의 월평균소득이 전년도 도시근로자 1인 가구 월평균소득의 100% 이하",
+    "assets": "1순위: 수급자 등 자격 확인 / 2순위: 국민임대주택 자산기준 충족 (총자산 34,500만원 이하, 자동차 4,542만원 이하) / 3순위: 행복주택(청년) 자산기준 충족 (총자산 25,100만원 이하, 자동차 4,542만원 이하)",
+    "residence": "공고일 현재(2026.12.03.) 무주택자인 미혼 청년",
+    "other": "외국인은 신청 불가(재외국민 거주자에 한해 신청 가능), 부모가 주택을 소유한 경우에도 신청 가능, 1인 1주택 신청(중복 신청 불가)"
+   },
    "uid": "LH:21637"
   },
   {
@@ -308,8 +326,14 @@
    "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a23eb9086428&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "LH 서울지역본부에서 신혼·신생아 매입임대주택Ⅰ 예비입주자 총 83호를 모집합니다. 시중 시세의 30~40% 수준으로 임대되며 무주택 신혼부부, 신생아 가구 등이 신청할 수 있습니다. 청약 신청은 2026년 12월 14일부터 12월 16일까지 진행됩니다.",
+   "eligibility": {
+    "age": null,
+    "income": "전년도 도시근로자 가구원수별 월평균소득의 70% 이하 (본인 및 배우자 모두 소득이 있는 경우 90% 이하)",
+    "assets": "총자산 34,500만원 이하, 자동차 4,542만원 이하 ('23.03.28 이후 출산 자녀가 있는 경우 최대 20%p 완화)",
+    "residence": "공고일('26.12.3) 현재 무주택세대구성원",
+    "other": "신혼부부(혼인 7년 이내), 예비신혼부부, 한부모가족(6세 이하 자녀), 유자녀 혼인가구(6세 이하 자녀), 신생아 가구(2년 이내 출산·입양) 중 하나에 해당하는 자"
+   },
    "uid": "LH:21635"
   },
   {
@@ -453,11 +477,17 @@
    "deposit": 135600000,
    "monthly_rent": 553700,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a22f6026d864&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "안양시 삼신6차아파트 및 비산초교 주변 청년임대주택(행복주택) 예비입주자를 모집합니다. 공급 대상은 안양시가 거주지, 대학 소재지 또는 소득 근거지인 청년, (예비)신혼부부, 한부모가족, 다자녀가구입니다. 청약 신청은 2026년 12월 14일부터 2026년 12월 18일까지 인터넷 및 현장에서 접수합니다.",
+   "eligibility": {
+    "age": "청년: 만 19세 이상 만 39세 이하인 자 (출생일 1986.12.1. ~ 2007.11.30.) / 사회초년생: 나이에 관계없이 소득이 있는 업무에 종사한 기간이 총 5년 이내인 자",
+    "income": "해당 세대의 월평균소득이 전년도 도시근로자 가구원수별 가구당 월평균소득의 100퍼센트 이하 (단, 청년 1인 가구 120%, 2인 가구 110%, 맞벌이 신혼부부 및 다자녀가구 120% 이하 등)",
+    "assets": "청년 계층: 총 자산가액 25,100만원 이하, 자동차가액 4,542만원 이하 / 신혼부부·한부모가족·다자녀가구 계층: 총 자산가액 34,500만원 이하, 자동차가액 4,542만원 이하",
+    "residence": "입주자모집공고일(2026.11.30.) 기준 거주지, 재학중인 대학 소재지 또는 종사중인 소득 근거지가 안양시인 자 중 무주택자 또는 무주택세대구성원",
+    "other": "본인 또는 배우자 입주 전까지 주택청약종합저축(청약저축 포함) 가입 사실을 증명할 수 있을 것, 청년 계층은 혼인 중이 아닐 것"
+   },
    "uid": "ETC:21629"
   },
   {
@@ -1151,7 +1181,7 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a0c83b0a3c68&fileSn=1",
    "lat": null,
    "lng": null,
    "summary": null,
@@ -1177,11 +1207,17 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a0c835fe5323&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "경상북도개발공사에서 영주시 가흥동 일원의 드림주택(신혼·신생아 매입임대주택Ⅰ) 16호 입주자 및 예비입주자를 모집합니다. 무주택 신혼부부, 한부모가족, 신생아가구 등이 신청할 수 있습니다. 신청 접수는 2026년 10월 7일부터 10월 8일까지 방문 또는 등기우편으로 진행됩니다.",
+   "eligibility": {
+    "age": null,
+    "income": "전년도 도시근로자 가구원수별 월평균소득의 70% 이하 (본인 및 배우자 모두 소득이 있는 경우 90% 이하)",
+    "assets": "총자산 34,500만원 이하, 자동차 4,542만원 이하",
+    "residence": "공고일(2026.09.22.) 현재 무주택세대구성원",
+    "other": "신혼부부(혼인 7년 이내), 예비신혼부부, 한부모가족(6세 이하 자녀), 유자녀 혼인가구(6세 이하 자녀), 신생아 가구(2년 이내 출산) 중 하나"
+   },
    "uid": "GBDC:21332"
   },
   {
@@ -1203,11 +1239,17 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://www.myhome.go.kr/hws/com/fms/cvplFileDownload.do?atchFileId=1a0c831170145&fileSn=1",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "경상북도개발공사에서 영주시 가흥동 1836번지 일원의 드림주택(청년 매입임대주택) 18호 입주자 및 예비입주자를 모집합니다. 공고일 기준 무주택자인 미혼 청년, 대학생, 취업준비생을 대상으로 최장 10년(자격 충족 시) 거주 가능하도록 공급합니다. 신청접수는 2026년 10월 7일부터 10월 8일까지 방문 또는 등기우편으로 진행됩니다.",
+   "eligibility": {
+    "age": "19세 이상39세 이하인 사람 (본 공고의 경우 1986. 09. 23 ~ 2007. 09. 22 출생자 지원 가능)",
+    "income": "1순위: 수급자 등 자격 확인 / 2순위: 본인과 부모의 월평균 소득이 전년도 도시근로자 가구원수별 가구당 월평균소득의 100% 이하 / 3순위: 본인의 월평균 소득이 전년도 도시근로자 1인 가구 월평균소득 100% 이하",
+    "assets": "1순위: 수급자 등 자격 확인 / 2순위: 국민임대주택 자산기준 충족(총자산 34,500만원 이하, 자동차 4,542만원 이하) / 3순위: 행복주택(청년) 자산기준 충족(총자산 25,100만원 이하, 자동차 4,542만원 이하)",
+    "residence": "공고일(2026.09.22.) 현재 무주택자인 미혼 청년",
+    "other": "대학생(입학·복학 예정자 포함), 취업준비생(고등학교·대학교 등을 졸업·중퇴 후 2년 이내인 사람으로서 미취업자) 신청 가능. 기혼자·외국인 신청 불가(재외국민 거주자 가능). 부모가 주택을 소유한 경우에도 신청 가능."
+   },
    "uid": "GBDC:21328"
   },
   {
@@ -2109,8 +2151,8 @@
    "region_sido": "경기",
    "region_sigungu": "경기도",
    "posted_at": "2026-08-21",
-   "apply_start": null,
-   "apply_end": null,
+   "apply_start": "2026-08-31",
+   "apply_end": "2026-09-13",
    "status": "-",
    "institution": null,
    "building_type": null,
@@ -2119,11 +2161,17 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=812&atchFileSn=1723386&atchFileDtlSn=1&mode=1&v=20260821094455",
    "lat": null,
    "lng": null,
-   "summary": null,
-   "eligibility": null,
+   "summary": "경기주택도시공사(GH)에서 경기도 의왕시 시청중심로 21에 위치한 Care Hub 특화형 매입임대주택(신혼부부형) 입주자를 모집합니다. 무주택세대구성원인 신혼부부, 한부모가족, 신생아 가구 등을 대상으로 71호를 모집합니다. 입주 신청은 2026년 8월 31일부터 2026년 9월 13일까지 온라인(구글 폼)으로 진행됩니다.",
+   "eligibility": {
+    "age": null,
+    "income": "전년도 도시근로자 가구당 월평균 소득의 100% 이하",
+    "assets": "행복주택 자산기준 충족 (총자산 34,500만원 이하, 자동차 4,542만원 이하)",
+    "residence": "입주자모집공고일(2026.08.21.) 현재 무주택세대구성원",
+    "other": "신생아 가구, 지원대상 한부모가족, 한부모 가족, 신혼부부(혼인 7년 이내), 예비신혼부부, 6세 이하 자녀가 있는 혼인가구 및 혼인가구 대상"
+   },
    "uid": "GH:매입임대-812"
   },
   {
@@ -2145,7 +2193,7 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": null,
+   "pdf_url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=803&atchFileSn=1607097&atchFileDtlSn=1&mode=1&v=20260707170543",
    "lat": null,
    "lng": null,
    "summary": null,
