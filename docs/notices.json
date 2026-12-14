@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T12:46:42.897971+09:00",
- "count": 67,
+ "generated_at": "2026-12-14T12:10:28.682479+09:00",
+ "count": 68,
  "notices": [
   {
    "source": "LH",
@@ -1632,6 +1632,38 @@
   },
   {
    "source": "SH",
+   "external_id": "314674",
+   "title": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+   "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=314674&multi_itm_seq=2",
+   "house_type": null,
+   "region_sido": "서울",
+   "region_sigungu": null,
+   "posted_at": "2026-12-14",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-15",
+   "status": null,
+   "institution": "서울주택도시개발공사",
+   "building_type": null,
+   "supply_count": null,
+   "winner_at": null,
+   "deposit": null,
+   "monthly_rent": null,
+   "contact": null,
+   "pdf_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=314674&fileTp=A&fileSeq=1",
+   "lat": null,
+   "lng": null,
+   "summary": "서울특별시 서초구 강남대로2길 79 대명파크힐 501호 특화형 매입임대주택(청년) 입주자를 모집합니다. 신청 자격은 만 19세 이상 39세 이하의 미혼 무주택 청년 대상입니다. 서류 접수 기간은 2026년 12월 14일부터 2026년 12월 15일까지입니다.",
+   "eligibility": {
+    "age": "만 19세 이상 만 39세 이하인 자(출생일 1986.12.15.~2007.12.14.)",
+    "income": "해당 세대의 월평균소득이 전년도 도시근로자 가구원수별 가구당 월평균소득의 100% 이하일 것",
+    "assets": "해당 세대의 자산이 행복주택 자산기준을 충족할 것 (총자산가액 34,500만원 이하, 자동차가액 4,542만원 이하)",
+    "residence": "공고일 현재 무주택자(본인)",
+    "other": "미혼 청년(기혼자, 외국인 신청 불가), 청년 1인 단독거주(타인 거주불가)"
+   },
+   "uid": "SH:314674"
+  },
+  {
+   "source": "SH",
    "external_id": "314619",
    "title": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
    "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=314619&multi_itm_seq=2",
@@ -1949,7 +1981,7 @@
    "posted_at": "2026-12-04",
    "apply_start": "2026-12-14",
    "apply_end": "2026-12-17",
-   "status": "공고중",
+   "status": "접수중",
    "institution": null,
    "building_type": null,
    "supply_count": null,
