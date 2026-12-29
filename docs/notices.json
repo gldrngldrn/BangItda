@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:07:45.737995+09:00",
+ "generated_at": "2026-12-29T23:08:26.558439+09:00",
  "count": 80,
  "notices": [
   {
@@ -1726,9 +1726,9 @@
   },
   {
    "source": "SH",
-   "external_id": "315688",
+   "external_id": "315784",
    "title": "2026년 3차 청년안심주택(공공임대) 입주자 모집공고",
-   "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315688&multi_itm_seq=2",
+   "detail_url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C297/www/brd/m_247/view.do?seq=315784&multi_itm_seq=2",
    "house_type": null,
    "region_sido": "서울",
    "region_sigungu": null,
@@ -1743,18 +1743,18 @@
    "deposit": null,
    "monthly_rent": null,
    "contact": null,
-   "pdf_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=315688&fileTp=A&fileSeq=3",
+   "pdf_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=315784&fileTp=A&fileSeq=3",
    "lat": null,
    "lng": null,
-   "summary": "서울주택도시개발공사에서 2026년 3차 서울시 청년안심주택(공공임대) 총 1,609세대의 입주자를 모집합니다. 공급 대상 지역은 광진구, 마포구, 금천구 등 서울시 내 각 단지입니다. 청약 신청은 2027년 1월 25일부터 1월 27일까지 인터넷으로 진행됩니다.",
+   "summary": "서울주택도시개발공사에서 2026년 3차 서울시 청년안심주택(공공임대) 총 1,609세대의 입주자를 모집합니다. 서울시 내 주요 대중교통 중심지 단지에 무주택 청년 및 신혼부부를 대상으로 공급됩니다. 청약 접수는 2027년 1월 25일부터 2027년 1월 27일까지 인터넷으로 진행됩니다.",
    "eligibility": {
     "age": "입주자모집공고일(2026.12.28.) 현재 19세 이상 39세 이하",
     "income": null,
     "assets": null,
     "residence": "무주택 청년 및 신혼부부 계층",
-    "other": "당첨자 및 세대구성원은 입주 즉시 해당 주택으로 전입신고를 하여야 함"
+    "other": "당첨자 및 세대구성원은 입주 즉시 해당 주택으로 전입신고를 하여야 하며, 허용되지 않은 동거인의 거주가 확인될 경우 계약해지 및 퇴거 사유가 됨"
    },
-   "uid": "SH:315688"
+   "uid": "SH:315784"
   },
   {
    "source": "SH",
